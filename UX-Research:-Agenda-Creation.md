@@ -11,7 +11,7 @@
 
 ### 2. Documents 
 
-* [Documentation: Agenda Requirements & Template](https://drive.google.com/drive/folders/1lX43W71U17G5R7QSEP8pR10AM1mf9u09?usp=sharing)
+* [Agenda Requirements & Template](https://drive.google.com/drive/folders/1lX43W71U17G5R7QSEP8pR10AM1mf9u09?usp=sharing)
 
 
 ### 3. Sythesis + Findings
