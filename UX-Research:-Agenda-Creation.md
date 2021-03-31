@@ -15,3 +15,5 @@
 
 
 ### 3. Sythesis + Findings
+
+* [User Flows](https://miro.com/app/board/o9J_lS-vI3g=/)
