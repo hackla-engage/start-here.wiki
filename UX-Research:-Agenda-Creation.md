@@ -28,8 +28,10 @@ _(Includes public input at meetings, public posting for agendas & reconsideratio
 
 
 ### 3. Sythesis + Findings
-We uncovered findings from user interviews that allowed us to create multiple user flows of the agenda creation process.
-
+Based on findings from our user interviews we created multiple user flows of the agenda creation process.
 
 [**User Flows**](https://miro.com/app/board/o9J_lS-vI3g=/)
+* Westlake South NC
+* DTLA NC
+* Empower LA Rep
 
