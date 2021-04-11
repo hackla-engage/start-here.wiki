@@ -5,7 +5,7 @@
 ## Documentation
 
 ### 1. User Interview
-* We conducted user interviews with neighborhood council members as well as other stakeholders to find out ways that the agenda creation process can be improved.
+* User interviews were conducted with various Neighborhood Council members as well as other stakeholders to find out ways to improve the agenda creation process.
 * [Interview Script](https://docs.google.com/document/d/10-sTSlJP3eSphUGOHnT_6r_-jPDzpr_-2ZMHvhUl4ms/edit?usp=sharing)
 
 
