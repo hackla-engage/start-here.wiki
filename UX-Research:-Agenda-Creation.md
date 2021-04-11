@@ -10,8 +10,9 @@
 
 
 ### 2. Documents 
-
+* During this phase of research, we received and compiled a list of resources for later reference.
 * [Agenda Requirements & Template](https://drive.google.com/drive/folders/1lX43W71U17G5R7QSEP8pR10AM1mf9u09?usp=sharing)
+  1. 
 
 
 ### 3. Sythesis + Findings
